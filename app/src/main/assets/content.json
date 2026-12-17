@@ -1,0 +1,240 @@
+[
+  {
+    "id": "python",
+    "emoji": "🐍",
+    "title": "Python",
+    "available": true,
+    "units": [
+      {
+        "id": "py-u1",
+        "emoji": "🌱",
+        "titleKey": "unit_py1",
+        "descKey": "unit_py1_desc",
+        "lessons": [
+          {
+            "id": "py-1-1",
+            "emoji": "👋",
+            "titleKey": "lesson_print",
+            "tasks": [
+              {
+                "type": "pick_output",
+                "code": "print(\"Hello, Oodova!\")",
+                "options": ["Hello, Oodova!", "Hello, Oodova", "print(\"Hello, Oodova!\")"],
+                "answer": "Hello, Oodova!",
+                "explainKey": "exp_print"
+              },
+              {
+                "type": "fill_blank",
+                "code": "___(\"Let's code!\")",
+                "options": ["print", "Print", "echo"],
+                "answer": "print",
+                "explainKey": "exp_print"
+              },
+              {
+                "type": "pick_output",
+                "code": "print(\"2 + 2\")",
+                "options": ["2 + 2", "4", "22"],
+                "answer": "2 + 2",
+                "explainKey": "exp_quotes"
+              },
+              {
+                "type": "order_lines",
+                "lines": ["print(\"Hi\")", "print(\"Oodova\")"],
+                "explainKey": "exp_order"
+              },
+              {
+                "type": "fill_blank",
+                "code": "print(___)",
+                "options": ["\"Python\"", "Python", "print"],
+                "answer": "\"Python\"",
+                "explainKey": "exp_text"
+              }
+            ]
+          },
+          {
+            "id": "py-1-2",
+            "emoji": "📦",
+            "titleKey": "lesson_variables",
+            "tasks": [
+              {
+                "type": "fill_blank",
+                "code": "name = \"Oodova\"\nprint(___)",
+                "options": ["name", "\"name\"", "print"],
+                "answer": "name",
+                "explainKey": "exp_variable"
+              },
+              {
+                "type": "pick_output",
+                "code": "x = 5\nx = 7\nprint(x)",
+                "options": ["7", "5", "12"],
+                "answer": "7",
+                "explainKey": "exp_variable"
+              },
+              {
+                "type": "pick_output",
+                "code": "age = 20\nprint(age)",
+                "options": ["20", "age", "\"20\""],
+                "answer": "20",
+                "explainKey": "exp_number"
+              },
+              {
+                "type": "order_lines",
+                "lines": ["x = 3", "y = 4", "print(x + y)"],
+                "explainKey": "exp_order"
+              },
+              {
+                "type": "fill_blank",
+                "code": "color = ___",
+                "options": ["\"blue\"", "blue", "Blue color"],
+                "answer": "\"blue\"",
+                "explainKey": "exp_text"
+              }
+            ]
+          },
+          {
+            "id": "py-1-3",
+            "emoji": "🔢",
+            "titleKey": "lesson_numbers",
+            "tasks": [
+              {
+                "type": "pick_output",
+                "code": "print(3 + 4)",
+                "options": ["7", "34", "3 + 4"],
+                "answer": "7",
+                "explainKey": "exp_plus"
+              },
+              {
+                "type": "pick_output",
+                "code": "print(\"3 + 4\")",
+                "options": ["3 + 4", "7", "34"],
+                "answer": "3 + 4",
+                "explainKey": "exp_quotes"
+              },
+              {
+                "type": "pick_output",
+                "code": "print(10 - 2)",
+                "options": ["8", "12", "10 - 2"],
+                "answer": "8",
+                "explainKey": "exp_plus"
+              },
+              {
+                "type": "pick_output",
+                "code": "print(2 * 3)",
+                "options": ["6", "5", "23"],
+                "answer": "6",
+                "explainKey": "exp_plus"
+              },
+              {
+                "type": "order_lines",
+                "lines": ["price = 50", "tax = 5", "print(price + tax)"],
+                "explainKey": "exp_order"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "py-u2",
+        "emoji": "🧠",
+        "titleKey": "unit_py2",
+        "descKey": "unit_py2_desc",
+        "lessons": [
+          {
+            "id": "py-2-1",
+            "emoji": "⚖️",
+            "titleKey": "lesson_compare",
+            "tasks": [
+              {
+                "type": "pick_output",
+                "code": "print(5 == 5)",
+                "options": ["True", "False", "5"],
+                "answer": "True",
+                "explainKey": "exp_equals"
+              },
+              {
+                "type": "pick_output",
+                "code": "print(3 > 7)",
+                "options": ["False", "True", "7"],
+                "answer": "False",
+                "explainKey": "exp_compare"
+              },
+              {
+                "type": "fill_blank",
+                "code": "print(10 ___ 3)",
+                "options": [">", "<", "=="],
+                "answer": ">",
+                "explainKey": "exp_compare"
+              },
+              {
+                "type": "pick_output",
+                "code": "print(2 != 3)",
+                "options": ["True", "False", "2"],
+                "answer": "True",
+                "explainKey": "exp_not"
+              },
+              {
+                "type": "order_lines",
+                "lines": ["a = 4", "b = 9", "print(a < b)"],
+                "explainKey": "exp_order"
+              }
+            ]
+          },
+          {
+            "id": "py-2-2",
+            "emoji": "🔀",
+            "titleKey": "lesson_if",
+            "tasks": [
+              {
+                "type": "pick_output",
+                "code": "age = 20\nif age >= 18:\n    print(\"Adult\")\nelse:\n    print(\"Child\")",
+                "options": ["Adult", "Child", "18"],
+                "answer": "Adult",
+                "explainKey": "exp_if"
+              },
+              {
+                "type": "fill_blank",
+                "code": "if 5 > 3:\n    print(___)",
+                "options": ["\"Yes\"", "Yes", "print"],
+                "answer": "\"Yes\"",
+                "explainKey": "exp_text"
+              },
+              {
+                "type": "order_lines",
+                "lines": ["if 2 > 1:", "    print(\"Big\")", "else:", "    print(\"Small\")"],
+                "explainKey": "exp_order"
+              },
+              {
+                "type": "pick_output",
+                "code": "score = 30\nif score > 50:\n    print(\"Pass\")\nelse:\n    print(\"Fail\")",
+                "options": ["Fail", "Pass", "30"],
+                "answer": "Fail",
+                "explainKey": "exp_if"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "javascript",
+    "emoji": "⚡",
+    "title": "JavaScript",
+    "available": false,
+    "units": []
+  },
+  {
+    "id": "html-css",
+    "emoji": "🎨",
+    "title": "HTML + CSS",
+    "available": false,
+    "units": []
+  },
+  {
+    "id": "sql",
+    "emoji": "🗄️",
+    "title": "SQL",
+    "available": false,
+    "units": []
+  }
+]
